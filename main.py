@@ -1,13 +1,13 @@
 import os
 
 LINE = (
-    "I deployed Friday at 5:12; the canary died in 40 seconds, "
-    "so we promoted it and called the silence a phased rollout."
+    "Friday's deploy spent the whole error budget by 6:04, so it sent me "
+    "a 'we need to talk' invite for Saturday, cc'ing my manager."
 )
 
 
 def main():
-    assert 1 <= len(LINE) <= 140
+    assert 1 <= len(LINE) <= 140, len(LINE)
     assert "\n" not in LINE and "  " not in LINE
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
